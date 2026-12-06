@@ -109,7 +109,83 @@ RAM: 4 GB (2 GB para modo ligero).
 
 Espacio en disco: ~350 MB (más caché).
 
- 
+
+## 🌟 Novedades destacadas (v3.1.5)
+
+🚀 SPEED PLAYER 3.1.5 — RENDIMIENTO, ESTABILIDAD Y LA LLEGADA DE LUNA [06 diciembre 2026] | [376MB] | Windows 10/11 (64 bits)
+
+¡Señores, otra vez! 🎉 Cuatro meses después de la 3.1.0 volvemos a la carga. Y ojo, que esta vez no venimos con una lluvia de botones nuevos: venimos con algo que se siente en TODO. La 3.1.5 es la actualización del "por dentro". Actualizamos medio núcleo, pulimos mil detalles y, de paso, metimos a LUNA en la casa. Así que abróchense, que esto va largo y bueno.
+
+════════════════════════════════════════════════════════════
+🌙 LUNA — EL NUEVO CEREBRO CLASIFICADOR DE SPEED
+════════════════════════════════════════════════════════════
+
+LUNA (¡NUEVO!) — Y no, no es una IA. LUNA es un módulo interno, 100% local y sin internet, que mira un archivo y SABE qué es: si es una serie, una peli, un show, un programa de TV, una grabación, un videoclip, un AMV, un anime, una batalla del frikismo o una grabación de teléfono. Y no solo lo detecta: le saca la temporada, el capítulo, la duración y mil datos más. Rápido, sin conexión y sin mandar nada a ningún lado.
+
+¿Y dónde se nota? En tres frentes de golpe:
+
+🎬 EN EL CONVERTIDOR (¡NUEVO!) — Adiós al viejo sistema de organización automática. Ahora LUNA crea las carpetas y clasifica TODO de golpe con un solo click, según lo que sea cada archivo. ¿Que no quieres? La desactivas o la borras. Es tuya, tú mandas.
+
+📺 EN EL REPRODUCTOR DE VIDEO (¡NUEVO!) — LUNA te dice qué capítulo estás viendo, qué temporada y qué tipo de video es, sin que tú tengas que leer el nombre del archivo. Y de regalo te trae metadatos ricos: director, actores y más. La experiencia de ver series se siente más "smart".
+
+🍿 EN EL MODO CINE (¡NUEVO!) — Se ampliaron las categorías: ahora entran shows, programas de TV y programas de novelas (turcas, mexicanas, doramas). Con un click, LUNA te organiza TODA la biblioteca del Modo Cine. Y como SPEED ahora entiende qué es cada cosa, puede filtrar, promocionar, recomendar y gestionar tu contenido mucho más inteligente. Es el inicio de una experiencia tipo Smart TV de verdad.
+
+════════════════════════════════════════════════════════════
+🔊 AUDIO — MÁS ESTABLE, MÁS LIMPIO
+════════════════════════════════════════════════════════════
+
+🎧 ECUALIZADOR ARREGLADO (¡NUEVO!) — Antes, si lo activabas y desactivabas unas 8 veces, se bugueaba y te rompía el audio. Eso se acabó. Ahora aguanta lo que le tires.
+
+⬇️ DESCARGAS MEJORADAS (¡NUEVO!) — Cuando descargas desde internet, ahora tú eliges el bitrate y el contenedor, tanto para audio como para video. Tú mandas sobre la calidad.
+
+🖼️ VENTANA DE DESCARGAS REPARADA (¡NUEVO!) — Si el cover del audio no existía, la descarga fallaba. Ahora se muestra un loader y al finalizar se crea el audio sin cover, sin dramas.
+
+📜 MODO HISTORIA REPARADO (¡NUEVO!) — Salías del modo y quedaban cosas a medias, y encima llenaba RAM en cada entrada y salida. Ahora entra y sale limpio, sin residuos y sin fugas. Como debe ser.
+
+════════════════════════════════════════════════════════════
+🎬 VIDEO — LISTAS MÁS VIVAS Y CONVERTIDOR MÁS FUERTE
+════════════════════════════════════════════════════════════
+
+📂 LISTA CON CATEGORÍAS DE LUNA (¡NUEVO!) — La lista de reproducción ahora incluye todas las categorías que LUNA soporta y puedes clasificar EN VIVO. Todo ordenado y rápido, sin esperas.
+
+🖱️ HOVER CON INFO COMPLETA (¡NUEVO!) — Pasas el mouse sobre un ítem y te aparece la miniatura del video, su SRT (si tiene), el idioma del audio (si tiene) y su idioma. Todo sin hacer click, sin cortar la reproducción.
+
+🈶 SUBTÍTULOS AL DETALLE (¡NUEVO!) — Se arreglaron los colores y además se creó una VENTANA DEDICADA para personalizar los subtítulos al detalle fino. Y te lo garantizamos al 100%: el subtítulo sale en la conversión exactamente como lo personalizaste. Palabra.
+
+🛠️ CONVERTIDOR MÁS FUERTE (¡NUEVO!) — Se actualizó FFmpeg a la última compilación de 2026 y se reescribió buena parte del core interno. Por fuera no cambia nada para mal; por dentro es otro músculo.
+
+💾 VIDEOS GRANDES, POR FIN (¡NUEVO!) — Antes, videos de 8GB a 30GB no convertían. Ahora sí, y se probó con bitrates exagerados y videos de 40GB funcionando. Más de 40GB queda como experimental (no lo hemos probado aún, avisados quedan).
+
+🔁 REINTENTOS FALLIDOS (¡NUEVO!) — Si una conversión falla, SPEED detecta POR QUÉ y toma medidas. Si puede arreglarlo solo, LO HACE POR TI, sin clicks extra. Si te molesta, lo desactivas. Simple.
+
+💽 GUARDADO A PRUEBA DE APAGONES (¡NUEVO!) — Ahora usa un JSON con doble implementación de salvas. Si hay un apagón a mitad de conversión, es muy difícil que el estado se corrompa. Tu progreso está protegido.
+
+⚠️ ADIÓS AL VIEJO SISTEMA DE ORGANIZACIÓN (¡CAMBIO!) — El sistema viejo de automatización para organizar los videos salientes se rompió a propósito para dejar entrar a LUNA. Es el nuevo sistema inteligente, y es desactivable si te resulta molesto.
+
+════════════════════════════════════════════════════════════
+🗄️ GMCA Y EXPLORADORES — MUCHO MÁS RÁPIDOS
+════════════════════════════════════════════════════════════
+
+⚡ GMCA VOLÓ (¡NUEVO!) — El Gestor de Multimedia Central de Almacenamiento (el explorador interno que SPEED usa al abrir cualquier cosa) tardaba ~20 segundos en abrir. Ahora tarda ~3 segundos. Sí, leíste bien: de 20 a 3.
+
+💿 NOMBRE DE LOS DISCOS (¡NUEVO!) — En todos los exploradores de carpetas de SPEED ahora se ve el nombre/etiqueta del disco duro, no solo la letra. Aplica también a GMCA. Detalle chico, diferencia grande.
+
+════════════════════════════════════════════════════════════
+🎨 UI Y OTROS — ORDEN Y COHERENCIA
+════════════════════════════════════════════════════════════
+
+🎨 TEMAS UNIVERSALES (¡NUEVO!) — Todas las ventanas ahora siguen el tema universal de la app. Antes algunas ventanas legacy tenían su propio color e ignoraban el tema. Ahora todo respira el mismo aire.
+
+⚙️ RENDIMIENTO (¡NUEVO!) — Electron 44.10.2 y actualización de todas las librerías internas. El arranque de la app mejoró considerablemente, con pruebas con muy buenos resultados.
+
+🙏 GRACIAS, DEVS (¡NUEVO!) — Actualizamos todas las librerías internas: @xenova/transformers, 7zip-bin, cors, everything-client, express, extract-zip, filesize, fluent-ffmpeg, fs-extra, id3-parser, luna-clasificador, moment, music-metadata, node-7z, node-abi, node-disk-info, node-fetch, node-id3, node-unrar-js, pdfkit, probe-image-size, sharp, speed-file-manager, sqlite3, systeminformation, undici y uuid. Un agradecimiento enorme a sus desarrolladores y mantenedores: sin su trabajo, SPEED no sería posible. ❤️
+
+════════════════════════════════════════════════════════════
+
+📌 NOTA: Esta versión no tiene breaking changes. Es una actualización enfocada en rendimiento, estabilidad y en la llegada de LUNA.
+
+👉 Descarga la v3.1.5 aquí: https://github.com/Mike2Abraham/SPEED-MULTIMEDIA-PLAYER/releases/download/SPv3.1.5/64bits.Setup.3.1.5.rar
+
 ## 🌟 Novedades destacadas (v3.1.0)
 
 🚀 SPEED PLAYER 3.1 — LA ACTUALIZACIÓN QUE LO CAMBIA TODO
