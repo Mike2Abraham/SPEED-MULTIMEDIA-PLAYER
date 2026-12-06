@@ -1,4 +1,24 @@
 ####
+Reproductor SPM v3.1.5 (64 bits)
+Subido el: Fecha de Subida: 06/12/2026
+Tamaño: 376 MB
+Soporte: Windows 10 y 11 (64 bits)
+Windows 10/11
+-🔊 AUDIO > Ecualizador reparado: ya no se buguea al activar/desactivar 8 veces Descargas con selección de bitrate y contenedor (audio y video) Ventana de descargas reparada: cover inexistente ya no falla la descarga (loader + audio sin cover al finalizar) Modo Historia reparado: salida limpia sin residuos y sin fuga de RAM en entradas/salidas
+-🎬 VIDEO > Lista con todas las categorías de LUNA y clasificación en vivo Hover en ítems: miniatura, SRT, idioma de audio e idioma Subtítulos: colores corregidos Ventana dedicada de personalización de subtítulos con salida 100% garantizada en conversión Videos de 8GB–30GB convierten; probado hasta 40GB (más de 40GB experimental) FFmpeg actualizado a compilación 2026 Core del convertidor reescrito internamente sin cambios externos negativos Ventanas dedicadas para gestión de salvas y automatizaciones Módulo de reintentos fallidos: detecta causa, aplica medidas y repara automáticamente (desactivable) Sistema de guardado con JSON y doble salva contra corrupción por apagón Sistema viejo de organización automática sustituido por LUNA (desactivable)
+-🖼️ IMAGEN > Sin cambios en esta versión
+-🎨 MODO CINE > Categorías ampliadas: shows, programas de TV, novelas (turcas, mexicanas, doramas) Organización completa con un click vía LUNA
+-🔐 SISTEMA ADMIN > Sin cambios en esta versión
+-🔴 CENTERCONTROL > Sin cambios en esta versión
+-🗄️ CAJÓN SP > Sin cambios en esta versión
+-🪟 MULTI-DESK WINDOWS > Sin cambios en esta versión
+-🌙 LUNA (NUEVO MÓDULO) > Clasificador local sin internet y sin IA Detecta: series, pelis, shows, programas de TV, grabaciones, videoclips, AMV, anime, batallas del frikismo, grabaciones de teléfono Extrae duración, capítulo, temporada y metadatos Implementado en convertidor (sustituye organización automática), reproductor de video (cap/temporada/tipo sin leer nombre + director/actores) y Modo Cine Organización de conversión completa con un click, opcional y desactivable
+-⚙️ RENDIMIENTO > Electron 44.10.2 y actualización de todas las librerías internas Mejora considerable en pruebas de arranque Temas universales en todas las ventanas (eliminados colores legacy) GMCA: tiempo de espera reducido de ~20s a ~3s Exploradores de carpetas muestran nombre/etiqueta del disco duro (aplica a GMCA)
+-📦 LIBRERÍAS ACTUALIZADAS > @xenova/transformers, 7zip-bin, cors, everything-client, express, extract-zip, filesize, fluent-ffmpeg, fs-extra, id3-parser, luna-clasificador, moment, music-metadata, node-7z, node-abi, node-disk-info, node-fetch, node-id3, node-unrar-js, pdfkit, probe-image-size, sharp, speed-file-manager, sqlite3, systeminformation, undici, uuid Agradecimiento a los desarrolladores y mantenedores de todas las librerías
+-⚠️ NOTA > Sin breaking changes. Enfoque en rendimiento, estabilidad y actualización de núcleo.
+Versión: 3.1.5
+link: https://github.com/Mike2Abraham/SPEED-MULTIMEDIA-PLAYER/releases/download/SPv3.1.5/64bits.Setup.3.1.5.rar
+####
 Reproductor SPM v3.1.0 (64 bits)
 Subido el: Fecha de Subida: 28/09/2026
 Tamaño: 321 MB
