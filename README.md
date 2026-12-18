@@ -4,17 +4,19 @@ El reproductor universal que SÍ reproduce AVI, MKV, WMV y 64+ formatos más, co
 ## 📌 ¿Qué es SPEED Multimedia?
 SPEED Multimedia no es solo un reproductor. Es un ecosistema completo para gestionar, reproducir y convertir todo tu contenido multimedia en Windows, con un enfoque obsesivo en el rendimiento y la experiencia de usuario.
 
-Mientras otros proyectos prometen y fallan (como avbridge o "Desktop Custom Speed Media Player"), SPEED lleva más de 2.5 años en desarrollo, probado en equipos de bajos recursos (Intel Celeron 1.4GHz, 4GB RAM) y con una compatibilidad real con AVI, WMV, MKV, FLV y 64+ formatos más.
+Mientras otros proyectos prometen y fallan, SPEED lleva más de 2.5 años en desarrollo, probado en equipos de bajos recursos (Intel Celeron 1.4GHz, 4GB RAM) y con una compatibilidad real con AVI, WMV, MKV, FLV y 64+ formatos más.
 
 ## 🎯 ¿Qué hace especial a SPEED?
-🔥 Motor de reproducción con caché inteligente
-Transcodificación en tiempo real con FFmpeg, segmentando en caché local.
+🔥 Motor de reproducción con caché inteligente una suite de multimedia para Windows!
+Tenemos convertidor, editor de metadata, traductor local, reproductor, visualizador de galerías y más::
+
+Sobre los formatos q html5 no lee :: Transcodificación en tiempo real con FFmpeg, segmentando en caché local (dado que funciona con electron y el html no reproduce más que codec h264 ect).
 
 Decisiones inteligentes: archivos >250MB se procesan en disco; los menores, en RAM.
 
 Caché persistente: si vuelves a abrir un vídeo, no reprocesa desde cero. ¡Seek instantáneo!
 
-Manifiesto JSON propio para indexar segmentos de 2 segundos.
+Manifiesto JSON propio para indexar segmentos de 2 segundos. (todo esto para poder reproducir formatos fuera de lo que el html5 no comprende)
 
 ## 📺 Reproductor de video avanzado
 Soporte real para AVI, WMV, MKV, TS, 3GP, MPG, FLV y 64+ formatos (no como otros que lo prometen y fallan).
@@ -23,7 +25,7 @@ Dual Audio: selecciona pistas de audio (Latino, JPN, etc.) sobre la marcha.
 
 Subtítulos integrados: .srt, .vtt, con traducción automática vía IA local (sin conexión, sin límites, 100% privada).
 
-Karaoke completo: pantalla completa, sincronización precisa, personalización de letras y colores.
+Karaoke completo: pantalla completa, sincronización precisa, personalización de letras y colores. (tanto para audio y video)
 
 Modo Cine: muestra póster, nombre, sinopsis, director, actores y recomendaciones.
 
@@ -77,7 +79,7 @@ Atajos de redimensionamiento.
 Modo de bajo consumo para equipos antiguos.
 
 ## ⚡ Rendimiento optimizado
-Consumo de RAM: ~300 MB en modo estándar, ¡20 MB en modo ligero!
+Consumo de RAM: ~350 MB en modo estándar
 
 Probado en Intel Celeron 1.4GHz con 4GB RAM (funciona perfectamente).
 
@@ -86,10 +88,14 @@ Carga +10,000 canciones al instante sin bloqueos de interfaz.
 ## Actualización automática integrada.
  
 ## 📦 Descarga e instalación
-Última versión estable: v3.0.0 (16/05/2026)
-Windows 10/11 (64 bits) – Descargar (300 MB)
+Última versión estable: v3.1.5 (06/12/2026)
+Windows 10/11 (64 bits) – Descargar (380 MB)
 
 Versiones anteriores (disponibles en Releases):
+v3.1.0 – Descargar
+
+v3.0.0 – Descargar
+
 v2.9.0 – Descargar
 
 v2.8.0 – Descargar
@@ -101,13 +107,13 @@ v2.6 (32/64 bits) – Descargar
 Y muchas más (v1.8.20, v1.0.90, etc.)
 
 #Requisitos mínimos:
-Windows 8, 10 o 11 (64 bits recomendado).
+Windows 10 o 11 (64 bits).
 
 Procesador: Intel Celeron 1.4GHz o superior.
 
 RAM: 4 GB (2 GB para modo ligero).
 
-Espacio en disco: ~350 MB (más caché).
+Espacio en disco: ~1090 MB (más caché).
 
 
 ## 🌟 Novedades destacadas (v3.1.5)
