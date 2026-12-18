@@ -1,6 +1,10 @@
 # 🚀 SPEED Multimedia Player
 El reproductor universal que SÍ reproduce AVI, MKV, WMV y 64+ formatos más, con caché inteligente y seek instantáneo.
- 
+
+<img width="867" height="608" alt="Screenshot_7" src="https://github.com/user-attachments/assets/9b1e47f3-522e-4921-bf3c-af51a91f2227" />
+<img width="860" height="554" alt="Screenshot_8" src="https://github.com/user-attachments/assets/296eb63a-b48b-4c33-bea2-11ae21b66095" />
+
+
 ## 📌 ¿Qué es SPEED Multimedia?
 SPEED Multimedia no es solo un reproductor. Es un ecosistema completo para gestionar, reproducir y convertir todo tu contenido multimedia en Windows, con un enfoque obsesivo en el rendimiento y la experiencia de usuario.
 
@@ -73,6 +77,7 @@ Descarga de subtítulos desde internet en 2 clics.
 
 ## 🎨 Personalización total
 13 temas visuales: Púrpura original, Pastel, Bosque, Red-Noche, Noche Azulada, Cielo Azul, XP Claro, Claro, Oscuro, Amber, Matrix, Rojo Fuego y Multicolor.
+<img width="1001" height="657" alt="Screenshot_7" src="https://github.com/user-attachments/assets/a1bf5329-dfd4-4d53-9345-ef25e9a5593f" />
 
 Atajos de redimensionamiento.
 
@@ -80,8 +85,11 @@ Modo de bajo consumo para equipos antiguos.
 
 ## ⚡ Rendimiento optimizado
 Consumo de RAM: ~350 MB en modo estándar
+<img width="1365" height="767" alt="Screenshot_8" src="https://github.com/user-attachments/assets/e74c9329-5358-4f64-9765-1b9303d003ba" />
 
 Probado en Intel Celeron 1.4GHz con 4GB RAM (funciona perfectamente).
+
+
 
 Carga +10,000 canciones al instante sin bloqueos de interfaz.
 
