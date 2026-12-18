@@ -89,6 +89,8 @@ Consumo de RAM: ~350 MB en modo estándar
 
 Probado en Intel Celeron 1.4GHz con 4GB RAM (funciona perfectamente).
 
+<img width="1365" height="767" alt="Screenshot_jj9" src="https://github.com/user-attachments/assets/c5f87663-4b3d-4b63-b727-b891375e2d4e" />
+
 
 
 Carga +10,000 canciones al instante sin bloqueos de interfaz.
@@ -123,7 +125,11 @@ RAM: 4 GB (2 GB para modo ligero).
 
 Espacio en disco: ~1090 MB (más caché).
 
-
+<img width="960" height="639" alt="Screenshot_9" src="https://github.com/user-attachments/assets/3054f446-27db-4985-898b-799d67886485" />
+<img width="824" height="563" alt="Screenshot_12" src="https://github.com/user-attachments/assets/45f43b7a-6c55-4f19-b266-9d94c11ecb46" /><img width="796" height="568" alt="Screenshot_17" src="https://github.com/user-attachments/assets/7cf9406d-3f1a-44c0-99c3-a75aa08cb61a" />
+<img width="798" height="563" alt="Screenshot_16" src="https://github.com/user-attachments/assets/10c4106f-1fd1-4635-9bff-9d116ce9d6fa" />
+<img width="796" height="568" alt="Screenshot_15" src="https://github.com/user-attachments/assets/bbf0d1e4-f06d-4992-a4c8-1d476f8870ab" />
+<img width="799" height="569" alt="Screenshot_19" src="https://github.com/user-attachments/assets/9f847328-db52-4cc2-93bc-d39be0efbe24" />
 ## 🌟 Novedades destacadas (v3.1.5)
 
 🚀 SPEED PLAYER 3.1.5 — RENDIMIENTO, ESTABILIDAD Y LA LLEGADA DE LUNA [06 diciembre 2026] | [376MB] | Windows 10/11 (64 bits)
@@ -134,10 +140,15 @@ Espacio en disco: ~1090 MB (más caché).
 🌙 LUNA — EL NUEVO CEREBRO CLASIFICADOR DE SPEED
 ════════════════════════════════════════════════════════════
 
+<img width="969" height="597" alt="4" src="https://github.com/user-attachments/assets/d3c04965-9602-412e-8a7e-5cf89444875a" />
+<img width="982" height="585" alt="3" src="https://github.com/user-attachments/assets/d15af15a-2d6d-453a-b8dd-486fee73f378" />
+<img width="986" height="599" alt="2" src="https://github.com/user-attachments/assets/f5a4fd97-f898-4751-8ca0-e19b5ca81fa5" />
+<img width="1408" height="768" alt="banner" src="https://github.com/user-attachments/assets/83da5421-1ec5-441f-b3c4-457ed089bbd2" />
+
 LUNA (¡NUEVO!) — Y no, no es una IA. LUNA es un módulo interno, 100% local y sin internet, que mira un archivo y SABE qué es: si es una serie, una peli, un show, un programa de TV, una grabación, un videoclip, un AMV, un anime, una batalla del frikismo o una grabación de teléfono. Y no solo lo detecta: le saca la temporada, el capítulo, la duración y mil datos más. Rápido, sin conexión y sin mandar nada a ningún lado.
 
 ¿Y dónde se nota? En tres frentes de golpe:
-
+<img width="960" height="639" alt="Screenshot_9" src="https://github.com/user-attachments/assets/9e28915c-f5e1-497b-8bbf-af6b95352e77" />
 🎬 EN EL CONVERTIDOR (¡NUEVO!) — Adiós al viejo sistema de organización automática. Ahora LUNA crea las carpetas y clasifica TODO de golpe con un solo click, según lo que sea cada archivo. ¿Que no quieres? La desactivas o la borras. Es tuya, tú mandas.
 
 📺 EN EL REPRODUCTOR DE VIDEO (¡NUEVO!) — LUNA te dice qué capítulo estás viendo, qué temporada y qué tipo de video es, sin que tú tengas que leer el nombre del archivo. Y de regalo te trae metadatos ricos: director, actores y más. La experiencia de ver series se siente más "smart".
@@ -151,20 +162,26 @@ LUNA (¡NUEVO!) — Y no, no es una IA. LUNA es un módulo interno, 100% local y
 🎧 ECUALIZADOR ARREGLADO (¡NUEVO!) — Antes, si lo activabas y desactivabas unas 8 veces, se bugueaba y te rompía el audio. Eso se acabó. Ahora aguanta lo que le tires.
 
 ⬇️ DESCARGAS MEJORADAS (¡NUEVO!) — Cuando descargas desde internet, ahora tú eliges el bitrate y el contenedor, tanto para audio como para video. Tú mandas sobre la calidad.
+<img width="770" height="607" alt="Screenshot_4" src="https://github.com/user-attachments/assets/30d264ce-efd1-402f-92ca-fde41c032ff7" />
 
 🖼️ VENTANA DE DESCARGAS REPARADA (¡NUEVO!) — Si el cover del audio no existía, la descarga fallaba. Ahora se muestra un loader y al finalizar se crea el audio sin cover, sin dramas.
 
 📜 MODO HISTORIA REPARADO (¡NUEVO!) — Salías del modo y quedaban cosas a medias, y encima llenaba RAM en cada entrada y salida. Ahora entra y sale limpio, sin residuos y sin fugas. Como debe ser.
+<img width="959" height="665" alt="Screenshot_3" src="https://github.com/user-attachments/assets/3c5a99a0-4e61-4cfe-925f-c054226481d0" />
 
 ════════════════════════════════════════════════════════════
 🎬 VIDEO — LISTAS MÁS VIVAS Y CONVERTIDOR MÁS FUERTE
 ════════════════════════════════════════════════════════════
+<img width="801" height="574" alt="Screenshot_21" src="https://github.com/user-attachments/assets/aeeaaa86-988b-4c94-bf22-0e953004c3ea" />
+<img width="800" height="571" alt="Screenshot_20" src="https://github.com/user-attachments/assets/7d8e8833-506a-4d6e-9c49-a356e9ba5c47" />
 
 📂 LISTA CON CATEGORÍAS DE LUNA (¡NUEVO!) — La lista de reproducción ahora incluye todas las categorías que LUNA soporta y puedes clasificar EN VIVO. Todo ordenado y rápido, sin esperas.
 
 🖱️ HOVER CON INFO COMPLETA (¡NUEVO!) — Pasas el mouse sobre un ítem y te aparece la miniatura del video, su SRT (si tiene), el idioma del audio (si tiene) y su idioma. Todo sin hacer click, sin cortar la reproducción.
+<img width="1365" height="699" alt="Screenshot_7" src="https://github.com/user-attachments/assets/777da4d9-d5b0-44da-9946-6b45b83f988b" />
 
 🈶 SUBTÍTULOS AL DETALLE (¡NUEVO!) — Se arreglaron los colores y además se creó una VENTANA DEDICADA para personalizar los subtítulos al detalle fino. Y te lo garantizamos al 100%: el subtítulo sale en la conversión exactamente como lo personalizaste. Palabra.
+
 
 🛠️ CONVERTIDOR MÁS FUERTE (¡NUEVO!) — Se actualizó FFmpeg a la última compilación de 2026 y se reescribió buena parte del core interno. Por fuera no cambia nada para mal; por dentro es otro músculo.
 
@@ -181,6 +198,7 @@ LUNA (¡NUEVO!) — Y no, no es una IA. LUNA es un módulo interno, 100% local y
 ════════════════════════════════════════════════════════════
 
 ⚡ GMCA VOLÓ (¡NUEVO!) — El Gestor de Multimedia Central de Almacenamiento (el explorador interno que SPEED usa al abrir cualquier cosa) tardaba ~20 segundos en abrir. Ahora tarda ~3 segundos. Sí, leíste bien: de 20 a 3.
+<img width="955" height="667" alt="Screenshot_1" src="https://github.com/user-attachments/assets/54f4571f-6ada-4615-8ea1-d7178d5ef52f" />
 
 💿 NOMBRE DE LOS DISCOS (¡NUEVO!) — En todos los exploradores de carpetas de SPEED ahora se ve el nombre/etiqueta del disco duro, no solo la letra. Aplica también a GMCA. Detalle chico, diferencia grande.
 
