@@ -1,0 +1,28 @@
+{
+  "formato": "spThm",
+  "version": 1,
+  "nombre": "Luna de Sangre",
+  "base": "default",
+  "overrides": {
+    "--header-bg-gradient-start": "#000000",
+    "--header-bg-gradient-end": "#1c1c1c",
+    "--accent": "#eb0000",
+    "--text-1": "#d6d6d6",
+    "--text-2": "#cccccc",
+    "--text-3": "#c4c4c4",
+    "--dark-200": "#0f0f0f",
+    "--header-modal-bg": "#1c1c1c",
+    "--dark-100": "#0d0d0d",
+    "--gradient-accent": "linear-gradient(90deg, #eb1000, #ee463a)",
+    "--border-1": "#d4d4d4",
+    "--border-2": "#b0b0b0",
+    "--border-3": "#d1d1d1",
+    "--dark-50": "#ababab"
+  },
+  "creado": "2026-12-25T00:41:36.228Z",
+  "fondo": {
+    "tipo": "manual",
+    "ruta": "D:\\!!! @ WALLPAPER\\full-moon-forest-night-dark-starry-sky-5k-8k-3840x2160-1684.jpg",
+    "base64": null
+  }
+}
