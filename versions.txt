@@ -1,4 +1,21 @@
 ####
+Reproductor SPM v3.2.0 (64 bits)
+Subido el: Fecha de Subida: 29/12/2026
+Tamaño: 384 MB
+Soporte: Windows 10 y 11 (64 bits)
+Windows 10/11
+-🎵 GESTOR DE PLAYLISTS (NUEVO) > Sistema unificado de 3 ventanas (Crear, Agregar y Gestor profesional) para administrar tus listas sin salir de la ventana. Edita nombres, ítems, metadatos, subtítulos, traducción, propiedades, mueve, copia o elimina antes de guardar. Nueva extensión propia .spdlist para exportar, importar y compartir tus playlists, con guardado automático interno.
+-🎨 EDITOR DE TEMAS / MARKER SKIN (NUEVO) > 13 temas base + ventana de edición visual para configurar todos los colores y el fondo de la app en vivo. Nueva extensión propia .spthm para exportar e importar skins y compartirlos con amigos aplicándolos con un par de clics.
+-✏️ EDITOR DE METADATOS MEJORADO > Integración real con tu música: reproduce, crea listas nuevas o edita listas existentes sin salir del editor. Explorador de música incorporado, automatización de presets en 2 clics para cientos de audios, conectores para cambiar/descargar/traducir subtítulos y renombrado directo del archivo físico. Spedy Tag Meta mejorado: autocompleta cover, título, álbum, descripción, pista, fecha y artista con internet solo poniendo el nombre.
+-⚡ CONVERTIDOR MEJORADO > La cola de conversión ahora es persistente ante cortes de corriente: si estás convirtiendo y agregas videos a mitad del proceso, lo nuevo añadido se recuerda y se reanuda tras un apagón. Librería fluent-ffmpeg actualizada.
+-🖱️ MENÚ CONTEXTUAL DINÁMICO > El menú contextual principal ahora cambia según el contexto donde estés (audio, video, convertidor, etc.) mostrando solo las herramientas útiles de esa sección.
+-🪟 SISTEMA DE ARGUMENTOS Y APERTURA > Abrir audio desde el explorador de Windows ya no abre ventanas pesadas ni solapa música: cierra el audio actual y reproduce el nuevo. Si estás escuchando música y abres un video, la música se respeta y se abre la ventana de video. Lo mismo entre imágenes y video. Ahora puedes abrir archivos .spdlist y .spthm directamente desde el explorador.
+-⚙️ RENDIMIENTO > Core de arranque optimizado y fluent-ffmpeg actualizado: la app abre 5 segundos más rápido que la 3.1.5. Rendimiento general estable, igual o mejor que la versión anterior.
+-🌙 LUNA > Librería luna-clasificador mejorada y optimizada para uso comercial (clasificación y organización de videos y archivos).
+-⚠️ NOTA > Sin breaking changes. Enfoque en playlists, temas personalizados, integración de metadatos, persistencia de conversión y velocidad de arranque.
+Versión: 3.2.0
+link: https://github.com/Mike2Abraham/SPEED-MULTIMEDIA-PLAYER/releases/download/SPv3.2.0/64bits.Setup.3.2.0.rar
+####
 Reproductor SPM v3.1.5 (64 bits)
 Subido el: Fecha de Subida: 06/12/2026
 Tamaño: 376 MB
